@@ -141,3 +141,13 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Security (Never upload API keys!)
+.env
+.env.local
